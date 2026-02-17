@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growth Stages | AI Plantation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="plantation.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#F9FAF9]">
+
+    <nav class="flex justify-between items-center px-10 py-6 bg-white sticky top-0 z-50 border-b border-gray-100">
+        <div class="text-xl font-bold flex items-center gap-2">
+            <a href="home.html" class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-black rounded flex items-center justify-center text-white text-[10px]">DM</div>
+                AI Powered Plantation
+            </a>
+        </div>
+        <div class="hidden md:flex gap-8">
+            <a href="home.html" class="nav-link">Solutions</a>
+            <a href="trackplant.html" class="nav-link">Track Plant</a>
+            <a href="growthstage.html" class="nav-link">Growth Stages</a>
+        </div>
+        <a href="caretips.html" class="btn-primary px-6 py-2 rounded-full">View Care Tips</a>
+    </nav>
+
+    <section class="py-20 px-10">
+        <div class="container mx-auto max-w-5xl">
+            
+            <div class="mb-16 reveal">
+                <h1 class="text-5xl font-extrabold text-[#2d4a2d] mb-6">Development Tracking</h1>
+                <p class="text-xl text-gray-500">Advanced AI monitoring for every phase of the plant lifecycle.</p>
+            </div>
+
+            <div class="bg-white rounded-[40px] overflow-hidden shadow-sm border border-gray-100 reveal">
+                <div class="relative h-[700px] bg-[#1a1a1a] flex items-center justify-center">
+                    
+                    <video 
+                        autoplay 
+                        muted 
+                        loop 
+                        playsinline 
+                        class="h-full w-auto max-w-full object-contain">
+                        <source src="C:\Users\Dineth Manadeera\OneDrive\Desktop\plant disease detector\images\Firefly AI-powered plantation monitoring and plant disease tracking system using image processing an.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <div class="absolute top-8 left-8">
+                        <span class="bg-white/90 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-widest text-[#2d4a2d] shadow-lg">
+                            Live Growth Feed
+                        </span>
+                    </div>
+                </div>
+
+                <div class="p-12">
+                    <div class="flex items-center gap-2 mb-4">
+                        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                        <span class="text-gray-400 font-bold uppercase text-xs tracking-widest">Active Monitoring</span>
+                    </div>
+                    <h3 class="text-4xl font-extrabold mb-6 text-[#2d4a2d]">Monitor growth stages</h3>
+                    <p class="text-gray-500 text-lg leading-relaxed">
+                        By utilizing high-resolution vertical scanning, our AI tracks the transition from seedling to maturity with 99% accuracy. This allows for precise harvest timing and nutrient adjustment.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="plantation.js"></script>
+</body>
+</html>
